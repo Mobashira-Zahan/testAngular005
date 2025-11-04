@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "name": "Gaming Mouse ",
+      "price": 1499,
+      "category": "Accessories",
+      "image": "https://img.freepik.com/premium-photo/close-up-gaming-mouse-with-rainbow-background_777078-17758.jpg",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Mechanical Keyboard",
+      "price": 4999,
+      "category": "Accessories",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2022/04/rgb-lit-gaming-mechanical-keyboard.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Ultra HD Monitor",
+      "price": 15999,
+      "category": "Displays",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25818371/Dell_UltraSharp_32_4K_Thunderbolt_Hub_Monitor_Lifestyle_3.jpg?quality=90&strip=all&crop=7.805%2C0%2C84.39%2C100&w=2400"
+    },
+    {
+      "id": "4",
+      "name": "Laptop",
+      "price": 30000,
+      "category": "Electonics",
+      "image": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGFwdG9wc3xlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000"
+    },
+    {
+      "id": "5",
+      "name": "Mouse",
+      "price": 1234,
+      "category": "ertyu",
+      "image": "https://m.media-amazon.com/images/I/61pDShoLXqL.jpg"
+    }
+  ]
+}

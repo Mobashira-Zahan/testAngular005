@@ -1,0 +1,39 @@
+ <div class="container mt-4">
+  <div class="card shadow border-0">
+    <div class="card-body">
+      <div class="row">
+        <!-- Image Section -->
+        <div class="col-md-4">
+          <img
+            [src]="product?.image"
+            [alt]="product?.name"
+            class="img-fluid rounded w-100"
+            style="height: 200px; object-fit: cover"
+          />
+        </div>
+
+        <!-- Details Section -->
+        <div class="col-md-8">
+          <h4 class="card-title text-primary">{{ product?.name }}</h4>
+          <p class="text-muted">Product ID: {{ id }}</p>
+
+          <div class="mb-2">
+            <strong>Price:</strong>
+            <span class="fs-5 text-success ms-2">${{ product?.price }}</span>
+          </div>
+
+          <div class="mb-3">
+            <strong>Category:</strong>
+            <span class="badge bg-secondary ms-2">{{ product?.category }}</span>
+          </div>
+
+          <!-- <p class="card-text">{{ product?.description }}</p> -->
+
+          <button class="btn btn-primary" routerLink="/products/list">
+            ← Back to List
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
